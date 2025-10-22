@@ -4,7 +4,8 @@ import AboutUs from "../Pages/AboutUs";
 import Homepage from "../Pages/Homepage";
 import AuthLayout from "../Layouts/AuthLayout";
 import LogIn from "../Pages/LogIn";
-import Signup from "../Pages/Signup";
+// import SignUp from "../Pages/Signup";
+import LogAround from "../Pages/LogAround";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -35,7 +36,7 @@ const router = createBrowserRouter([
       },
       {
         path: "/auth/signup",
-        element: <Signup />,
+        element: <LogAround />,
       },
     ],
   },

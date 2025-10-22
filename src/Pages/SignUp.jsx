@@ -1,17 +1,17 @@
 import { Link } from "react-router";
 
-const Signup = () => {
+const SignUp = () => {
   return (
     <div className="flex justify-center relative items-center bg-amber-200 min-h-screen">
       <Link to={"/"} className="text-3xl absolute top-4 right-4 text-red-700">
         X
       </Link>
-      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+      <div className="card bg-base-100 w-full max-w-md shrink-0 shadow-2xl">
         <div className="card-body w-1/2">
           <fieldset className="fieldset">
             <label className="label">enter Email </label>
             <input type="email" className="input w-full" placeholder="Email" />
-            <label className="label">Password</label>
+            <label className="label">Password as</label>
             <input
               type="password"
               className="input w-full"
@@ -27,7 +27,7 @@ const Signup = () => {
                 Log In
               </Link>
             </div>
-            <button className="btn btn-neutral mt-4">Sign Up</button>
+            <button className="btn btn-neutral mt-4">Sign Up now</button>
           </fieldset>
         </div>
       </div>
@@ -35,4 +35,4 @@ const Signup = () => {
   );
 };
 
-export default Signup;
+export default SignUp;

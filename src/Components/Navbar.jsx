@@ -53,11 +53,15 @@ const Navbar = () => {
         <div className="navbar-center menu menu-horizontal gap-10 hidden lg:flex">
           <MyLink to={"/"}>Home</MyLink>
 
-          <MyLink to={"/"}>Home</MyLink>
+          <MyLink to={"/about"}>About Us</MyLink>
 
-          <MyLink to={"/"}>Home</MyLink>
+          <MyLink to={"/profile"}>Profile</MyLink>
         </div>
-        <div className="navbar-end"></div>
+        <div className="navbar-end">
+          <Link className="btn btn-primary" to={"/auth/login"}>
+            Login
+          </Link>
+        </div>
       </MyContainer>
     </div>
   );
