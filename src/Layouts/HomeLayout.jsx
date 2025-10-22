@@ -9,7 +9,7 @@ const HomeLayout = () => {
     <div className="flex flex-col min-h-screen">
       <Navbar />
       <RouteLoader>
-        <div className="h-[90vh] w-screen"></div>
+        {/* <div className="h-[90vh] w-screen"></div> */}
         <Outlet />
       </RouteLoader>
       <Footer />

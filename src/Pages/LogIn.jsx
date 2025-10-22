@@ -24,7 +24,9 @@ const LogIn = () => {
               placeholder="Password"
             />
             <div>
-              <a className="link link-hover">Forgot password?</a>
+              <Link to={"/auth/forgot-password"} className="link link-hover">
+                Forgot Password?
+              </Link>
               <Link to={"/auth/signup"} className="link link-hover float-right">
                 New? Sign Up
               </Link>

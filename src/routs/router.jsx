@@ -6,6 +6,8 @@ import AuthLayout from "../Layouts/AuthLayout";
 import LogIn from "../Pages/LogIn";
 // import SignUp from "../Pages/Signup";
 import LogAround from "../Pages/LogAround";
+import Details from "../Pages/Details";
+import ForgotPassword from "../Pages/ForgotPassword";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -13,26 +15,31 @@ const router = createBrowserRouter([
     children: [
       {
         path: "",
-        element: <Homepage></Homepage>,
+        element: <Homepage />,
       },
-      {
-        // path: "/category/:id",
-        // element: <CategoryNews></CategoryNews>,
-        // loader: () => fetch("/news.json"),
-      },
+
       {
         path: "/about",
         element: <AboutUs />,
+      },
+
+      {
+        path: "/details/:id",
+        element: <Details />,
       },
     ],
   },
   {
     path: "/auth",
-    element: <AuthLayout></AuthLayout>,
+    element: <AuthLayout />,
     children: [
       {
         path: "/auth/login",
         element: <LogIn />,
+      },
+      {
+        path: "/auth/forgot-password",
+        element: <ForgotPassword />,
       },
       {
         path: "/auth/signup",

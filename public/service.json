@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 101,
+    "serviceName": "Heated Bed & Blanket Consultation",
+    "providerName": "The Cozy Nook",
+    "providerEmail": "support@cozynook.com",
+    "price": 20,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "Expert guidance on selecting the best and safest heated beds, blankets, and thermal mats for your pet this winter.",
+    "image": "https://i.postimg.cc/winterbed.png",
+    "category": "Bedding & Comfort"
+  },
+  {
+    "serviceId": 102,
+    "serviceName": "Anti-Freeze Safety & Toxicity Check-up",
+    "providerName": "PetGuard Vets",
+    "providerEmail": "vets@petguard.com",
+    "price": 65,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "A focused veterinary check-up and consultation on winter hazards like antifreeze, road salt, and proper pet hydration.",
+    "image": "https://i.postimg.cc/safetycheck.png",
+    "category": "Veterinary & Safety"
+  },
+  {
+    "serviceId": 103,
+    "serviceName": "Winter Paw Protection Boot Camp",
+    "providerName": "Walkies Paws",
+    "providerEmail": "info@walkiespaws.com",
+    "price": 35,
+    "rating": 4.6,
+    "slotsAvailable": 4,
+    "description": "Training session to help pets comfortably wear winter boots and application of protective paw wax for ice and salt.",
+    "image": "https://i.postimg.cc/pawtraining.png",
+    "category": "Training & Protection"
+  },
+  {
+    "serviceId": 104,
+    "serviceName": "Indoor Pet Enrichment Session",
+    "providerName": "Furry Fun Trainers",
+    "providerEmail": "hello@furryfun.com",
+    "price": 45,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "A personalized 1-hour session of indoor games, puzzle toys, and mental stimulation to prevent winter boredom and restlessness.",
+    "image": "https://i.postimg.cc/enrichment.png",
+    "category": "Behavior & Exercise"
+  },
+  {
+    "serviceId": 105,
+    "serviceName": "Senior Pet Joint Warmth Therapy",
+    "providerName": "Gentle Paws Rehab",
+    "providerEmail": "rehab@gentlepaws.com",
+    "price": 75,
+    "rating": 4.9,
+    "slotsAvailable": 1,
+    "description": "Specialized session including gentle massage, heat pack treatment, and supplement recommendations for aging pets with arthritis in cold weather.",
+    "image": "https://i.postimg.cc/seniorcare.png",
+    "category": "Wellness & Therapy"
+  },
+  {
+    "serviceId": 106,
+    "serviceName": "Custom Calorie & Winter Diet Plan",
+    "providerName": "NutriPet Advisors",
+    "providerEmail": "advice@nutripet.com",
+    "price": 50,
+    "rating": 4.7,
+    "slotsAvailable": 2,
+    "description": "Tailored nutritional plan adjusting calorie intake and essential fatty acids to meet your pet's energy needs during colder months.",
+    "image": "https://i.postimg.cc/dietplan.png",
+    "category": "Nutrition"
+  }
+]
