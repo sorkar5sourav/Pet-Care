@@ -11,8 +11,8 @@ const Homepage = () => {
         <SkeletonLoader count={12} />
       ) : (
         <div className="grid grid-cols-1 lg:grid-cols-2 p-10 gap-6">
-          {services.map((product) => (
-            <ServiceCard key={product.id} product={product} />
+          {services.map((service) => (
+            <ServiceCard key={service.serviceId} service={service} />
           ))}
         </div>
       )}

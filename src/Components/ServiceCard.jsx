@@ -1,19 +1,28 @@
 import React from "react";
 
-const ServiceCard = () => {
+import { Link } from "react-router";
+const ServiceCard = ({ service }) => {
+  const { Name, price, rating, image, serviceId } = service;
+  //   console.log(service);
   return (
     <div className="card lg:card-side bg-base-100 shadow-sm">
       <figure>
-        <img
-          src="https://img.daisyui.com/images/stock/photo-1494232410401-ad00d5433cfa.webp"
-          alt="Album"
-        />
+        <img src={image} alt={Name} />
       </figure>
       <div className="card-body">
-        <h2 className="card-title">New album is released!</h2>
-        <p>Click the button to listen on Spotiwhy app.</p>
+        <h2 className="card-title">{Name}</h2>
+        <div className="flex justify-between font-medium">
+          <div className="px-[10px] py-[6px] rounded-md flex items-center text-[#00d390] bg-green-100">
+            {price}$
+          </div>
+          <div className="px-[10px] py-[6px] rounded-md flex items-center text-[#ff8811] bg-amber-100">
+            {rating}★
+          </div>
+        </div>
         <div className="card-actions justify-end">
-          <button className="btn btn-primary">Listen</button>
+          <Link to={`/details/${serviceId}`} className="btn btn-primary w-2/5">
+            View Details
+          </Link>
         </div>
       </div>
     </div>
