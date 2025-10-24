@@ -1,6 +1,6 @@
-import { createBrowserRouter } from "react-router";
+import { createBrowserRouter } from "react-router-dom";
 import HomeLayout from "../Layouts/HomeLayout";
-import AboutUs from "../Pages/AboutUs";
+import Services from "../Pages/Services";
 import Homepage from "../Pages/Homepage";
 import AuthLayout from "../Layouts/AuthLayout";
 import LogIn from "../Pages/LogIn";
@@ -8,6 +8,9 @@ import LogIn from "../Pages/LogIn";
 import LogAround from "../Pages/LogAround";
 import Details from "../Pages/Details";
 import ForgotPassword from "../Pages/ForgotPassword";
+import PrivateRoute from "./PrivateRoute";
+import Profile from "../Pages/Profile";
+import UpdateProfile from "../Pages/UpdateProfile";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -19,13 +22,32 @@ const router = createBrowserRouter([
       },
 
       {
-        path: "/about",
-        element: <AboutUs />,
+        path: "/service",
+        element: <Services />,
       },
-
+      {
+        path: "/profile",
+        element: (
+          <PrivateRoute>
+            <Profile />
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/update-profile",
+        element: (
+          <PrivateRoute>
+            <UpdateProfile />
+          </PrivateRoute>
+        ),
+      },
       {
         path: "/details/:id",
-        element: <Details />,
+        element: (
+          <PrivateRoute>
+            <Details />
+          </PrivateRoute>
+        ),
       },
     ],
   },
@@ -48,10 +70,6 @@ const router = createBrowserRouter([
     ],
   },
 
-  {
-    path: "/profile",
-    element: <h2>Profile</h2>,
-  },
   {
     path: "/*",
     element: <h2>404 NOT FOUND</h2>,

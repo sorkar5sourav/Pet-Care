@@ -17,7 +17,7 @@ const RouteLoader = ({ children }) => {
 
   if (isLoading) {
     return (
-      <div className="flex items-center grow gap-8 justify-center min-h-[80vh]">
+      <div className="flex items-center grow gap-8 justify-center min-h-screen flex-1">
         <span className="loading loading-spinner loading-xl text-primary"></span>{" "}
         <span className="text-5xl">Loading...</span>
       </div>

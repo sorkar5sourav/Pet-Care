@@ -1,8 +1,23 @@
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
 import MyContainer from "./MyContainer";
 import MyLink from "./MyLink";
-
+import { AuthContext } from "../context/AuthContext";
+import { useContext } from "react";
+import { toast } from "react-toastify";
+import { RingLoader } from "react-spinners";
 const Navbar = () => {
+  const { user, signoutUserFunc, setUser, loading } = useContext(AuthContext);
+  // console.log(user);
+  const handleSignout = () => {
+    signoutUserFunc()
+      .then(() => {
+        toast.success("Signout successful");
+        setUser(null);
+      })
+      .catch((e) => {
+        toast.error(e.message);
+      });
+  };
   return (
     <div className="bg-base-100 shadow-sm w-full ">
       <MyContainer className=" navbar p-4">
@@ -33,7 +48,7 @@ const Navbar = () => {
                 <MyLink to={"/"}>Home</MyLink>
               </li>
               <li>
-                <MyLink to={"/about"}>About Us</MyLink>
+                <MyLink to={"/service"}>Services</MyLink>
               </li>
               <li>
                 <MyLink to={"/profile"}>Profile</MyLink>
@@ -43,7 +58,7 @@ const Navbar = () => {
           <Link to="/">
             <div className="flex items-center text-xl font-bold text-violet-600">
               <img
-                src="https://i.ibb.co.com/39pZGd84/Gemini-Generated-Image-xhlddwxhlddwxhld.png"
+                src="https://i.ibb.co/39pZGd84/Gemini-Generated-Image-xhlddwxhlddwxhld.png"
                 className="h-10 mr-2 w-10"
               />
               HERO.IO
@@ -53,14 +68,54 @@ const Navbar = () => {
         <div className="navbar-center menu menu-horizontal gap-10 hidden lg:flex">
           <MyLink to={"/"}>Home</MyLink>
 
-          <MyLink to={"/about"}>About Us</MyLink>
+          <MyLink to={"/service"}>Services</MyLink>
 
           <MyLink to={"/profile"}>Profile</MyLink>
         </div>
         <div className="navbar-end">
-          <Link className="btn btn-primary" to={"/auth/login"}>
-            Login
-          </Link>
+          {loading ? (
+            <RingLoader color="#e74c3c" />
+          ) : user ? (
+            <div className="dropdown dropdown-hover dropdown-end">
+              <div tabIndex={0} role="button" className="">
+                <img
+                  tabIndex={0}
+                  role="button"
+                  src={
+                    user?.photoURL ||
+                    "https://i.ibb.co.com/rRsXMwTN/profile-demo.webp"
+                  }
+                  className="h-10 rounded-full hover:scale-110 transition-transform duration-200 mx-auto"
+                  alt=""
+                />
+              </div>
+              <ul
+                tabIndex="-1"
+                className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
+              >
+                <li>
+                  <h2 className="btn bg-white border-none h-10 text-lg">
+                    {user?.displayName}
+                  </h2>
+                </li>
+                <li>
+                  <div onClick={handleSignout} className="my-btn w-full">
+                    Sign Out
+                  </div>
+                </li>
+              </ul>
+            </div>
+          ) : (
+            <button className="my-btn">
+              <Link className="hover:underline" to={"/auth/signup"}>
+                Sign Up
+              </Link>
+              /
+              <Link className="hover:underline" to={"/auth/login"}>
+                Log In
+              </Link>
+            </button>
+          )}
         </div>
       </MyContainer>
     </div>

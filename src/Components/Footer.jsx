@@ -41,9 +41,6 @@ const Footer = () => {
           <NavLink to={"/auth/login"} className="link link-hover">
             Log In
           </NavLink>
-          <NavLink to={"/auth/signup"} className="link link-hover">
-            Sign Up
-          </NavLink>
         </nav>
         <nav>
           <h6 className="footer-title">Customer Service</h6>

@@ -1,10 +1,11 @@
 import { useParams } from "react-router-dom";
 import useServices from "../Components/UseService";
+import { AuthContext } from "../context/AuthContext";
+import MyContainer from "../Components/MyContainer";
 const Details = () => {
   const { services, loading } = useServices();
   const { id } = useParams();
   const service = services.find((p) => p.serviceId === Number(id));
-
   if (loading) {
     return (
       <div className="p-4">
@@ -36,30 +37,31 @@ const Details = () => {
     slotsAvailable,
     category,
   } = service;
-
   return (
-    <div className="p-4">
-      <h2 className="text-2xl font-bold mb-2">{Name}</h2>
-      <img src={image} alt={Name} className="mb-4" />
-      <p className="mb-2">
-        <strong>Description:</strong> {description}
-      </p>
-      <p className="mb-2">
-        <strong>Provider:</strong> {providerName} ({providerEmail})
-      </p>
-      <p className="mb-2">
-        <strong>Price:</strong> ${price}
-      </p>
-      <p className="mb-2">
-        <strong>Rating:</strong> {rating}★
-      </p>
-      <p className="mb-2">
-        <strong>Slots Available:</strong> {slotsAvailable}
-      </p>
-      <p className="mb-2">
-        <strong>Category:</strong> {category}
-      </p>
-    </div>
+    <MyContainer>
+      <div className="p-4 text-center">
+        <h2 className="text-2xl font-bold mb-2">{Name}</h2>
+        <img src={image} alt={Name} className="mb-4 mx-auto" />
+        <p className="mb-2">
+          <strong>Description:</strong> {description}
+        </p>
+        <p className="mb-2">
+          <strong>Provider:</strong> {providerName} ({providerEmail})
+        </p>
+        <p className="mb-2">
+          <strong>Price:</strong> ${price}
+        </p>
+        <p className="mb-2">
+          <strong>Rating:</strong> {rating}★
+        </p>
+        <p className="mb-2">
+          <strong>Slots Available:</strong> {slotsAvailable}
+        </p>
+        <p className="mb-2">
+          <strong>Category:</strong> {category}
+        </p>
+      </div>
+    </MyContainer>
   );
 };
 

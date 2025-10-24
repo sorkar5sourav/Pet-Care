@@ -2,26 +2,23 @@ import React, { useEffect, useState } from "react";
 import { AuthContext } from "./AuthContext";
 import {
   createUserWithEmailAndPassword,
-  GithubAuthProvider,
   GoogleAuthProvider,
   onAuthStateChanged,
-  sendEmailVerification,
   sendPasswordResetEmail,
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
   updateProfile,
 } from "firebase/auth";
-import { auth } from "../firebase/firebase.config";
+import { auth } from "../Components/firebase.config";
 
 const googleProvider = new GoogleAuthProvider();
-const githubProvider = new GithubAuthProvider();
 
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
 
-  console.log(auth);
+  // console.log(auth);
 
   const createUserWithEmailAndPasswordFunc = (email, password) => {
     return createUserWithEmailAndPassword(auth, email, password);
@@ -34,11 +31,6 @@ const AuthProvider = ({ children }) => {
     });
   };
 
-  const sendEmailVerificationFunc = () => {
-    setLoading(true);
-    return sendEmailVerification(auth.currentUser);
-  };
-
   const signInWithEmailAndPasswordFunc = (email, password) => {
     setLoading(true);
     return signInWithEmailAndPassword(auth, email, password);
@@ -46,10 +38,6 @@ const AuthProvider = ({ children }) => {
   const signInWithEmailFunc = () => {
     setLoading(true);
     return signInWithPopup(auth, googleProvider);
-  };
-  const signInWithGithubFunc = () => {
-    setLoading(true);
-    return signInWithPopup(auth, githubProvider);
   };
 
   const signoutUserFunc = () => {
@@ -67,10 +55,8 @@ const AuthProvider = ({ children }) => {
     createUserWithEmailAndPasswordFunc,
     signInWithEmailAndPasswordFunc,
     signInWithEmailFunc,
-    signInWithGithubFunc,
     signoutUserFunc,
     sendPassResetEmailFunc,
-    sendEmailVerificationFunc,
     updateProfileFunc,
     loading,
     setLoading,
@@ -78,7 +64,7 @@ const AuthProvider = ({ children }) => {
 
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currUser) => {
-      console.log(currUser);
+      // console.log(currUser);
       setUser(currUser);
       setLoading(false);
     });
@@ -88,7 +74,9 @@ const AuthProvider = ({ children }) => {
     };
   }, []);
 
-  return <AuthContext value={authInfo}>{children}</AuthContext>;
+  return (
+    <AuthContext.Provider value={authInfo}>{children}</AuthContext.Provider>
+  );
 };
 
 export default AuthProvider;

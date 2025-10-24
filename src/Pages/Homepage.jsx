@@ -8,9 +8,9 @@ const Homepage = () => {
   return (
     <MyContainer>
       {loading ? (
-        <SkeletonLoader count={12} />
+        <SkeletonLoader count={6} />
       ) : (
-        <div className="grid grid-cols-1 lg:grid-cols-2 p-10 gap-6">
+        <div className="grid flex-1 grid-cols-1 lg:grid-cols-2 p-10 gap-6">
           {services.map((service) => (
             <ServiceCard key={service.serviceId} service={service} />
           ))}
