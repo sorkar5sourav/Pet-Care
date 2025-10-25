@@ -3,10 +3,11 @@ import MyContainer from "./MyContainer";
 import MyLink from "./MyLink";
 import { AuthContext } from "../context/AuthContext";
 import { useContext } from "react";
-import { toast } from "react-toastify";
 import { RingLoader } from "react-spinners";
+import { toast } from "react-hot-toast";
 const Navbar = () => {
   const { user, signoutUserFunc, setUser, loading } = useContext(AuthContext);
+
   // console.log(user);
   const handleSignout = () => {
     signoutUserFunc()
@@ -42,7 +43,7 @@ const Navbar = () => {
             </div>
             <ul
               tabIndex={0}
-              className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+              className="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-52 p-2 shadow"
             >
               <li>
                 <MyLink to={"/"}>Home</MyLink>
@@ -56,12 +57,12 @@ const Navbar = () => {
             </ul>
           </div>
           <Link to="/">
-            <div className="flex items-center text-xl font-bold text-violet-600">
+            <div className="flex items-center text-xl font-bold text-blue-600">
               <img
                 src="https://i.ibb.co/39pZGd84/Gemini-Generated-Image-xhlddwxhlddwxhld.png"
                 className="h-10 mr-2 w-10"
               />
-              HERO.IO
+              PET CARE
             </div>
           </Link>
         </div>
@@ -79,19 +80,14 @@ const Navbar = () => {
             <div className="dropdown dropdown-hover dropdown-end">
               <div tabIndex={0} role="button" className="">
                 <img
-                  tabIndex={0}
-                  role="button"
-                  src={
-                    user?.photoURL ||
-                    "https://i.ibb.co.com/rRsXMwTN/profile-demo.webp"
-                  }
                   className="h-10 rounded-full hover:scale-110 transition-transform duration-200 mx-auto"
-                  alt=""
+                  src={user.photoURL}
+                  alt={user.displayName}
                 />
               </div>
               <ul
                 tabIndex="-1"
-                className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
+                className="dropdown-content menu bg-base-100 rounded-box z-10 w-52 p-2 shadow-sm"
               >
                 <li>
                   <h2 className="btn bg-white border-none h-10 text-lg">

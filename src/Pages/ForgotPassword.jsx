@@ -1,7 +1,7 @@
 import React, { useContext, useState } from "react";
 import { Link } from "react-router-dom";
 import { AuthContext } from "../context/AuthContext";
-import { toast } from "react-toastify";
+import { toast } from "react-hot-toast";
 import { useLocation } from "react-router-dom";
 
 const ForgotPassword = () => {
@@ -35,8 +35,12 @@ const ForgotPassword = () => {
     }
   };
   if (isSubmitted) {
+    window.open(
+      "https://mail.google.com/mail/u/0/?tab=rm&ogbl=#inbox",
+      "_blank"
+    );
     return (
-      <div className="flex justify-center items-center p-4 min-h-screen relative bg-amber-200">
+      <div className="flex justify-center items-center p-4 flex-1 relative bg-amber-200">
         <Link to={"/"} className="text-3xl absolute top-4 right-4 text-red-700">
           X
         </Link>
@@ -71,7 +75,7 @@ const ForgotPassword = () => {
   }
 
   return (
-    <div className="flex justify-center items-center p-4 min-h-screen relative bg-amber-200">
+    <div className="flex justify-center items-center p-4 flex-1 grow relative bg-amber-200">
       <Link to={"/"} className="text-3xl absolute top-4 right-4 text-red-700">
         X
       </Link>

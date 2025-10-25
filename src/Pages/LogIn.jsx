@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 
 import { FaEye } from "react-icons/fa";
 import { IoEyeOff } from "react-icons/io5";
-import { toast } from "react-toastify";
+import { toast } from "react-hot-toast";
 import { AuthContext } from "../context/AuthContext";
 import { Navigate } from "react-router";
 
@@ -72,7 +72,7 @@ const LogIn = () => {
   };
 
   return (
-    <div className="flex justify-center items-center p-4 min-h-screen relative bg-amber-200">
+    <div className="flex flex-1 justify-center items-center p-4 relative bg-amber-200">
       <Link to={"/"} className="text-3xl absolute top-4 right-4 text-red-700">
         X
       </Link>

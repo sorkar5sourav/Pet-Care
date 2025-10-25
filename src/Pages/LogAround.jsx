@@ -1,7 +1,7 @@
 import React, { useContext, useState } from "react";
 import { Link, Navigate, useNavigate } from "react-router";
 import { AuthContext } from "../context/AuthContext";
-import { toast } from "react-toastify";
+import { toast } from "react-hot-toast";
 import { FaEye } from "react-icons/fa";
 import { IoEyeOff } from "react-icons/io5";
 // when i made a signin page it got a problem with
@@ -91,7 +91,7 @@ const LogAround = () => {
   return (
     <form
       onSubmit={handleRegister}
-      className="flex justify-center relative items-center p-4 bg-amber-200 min-h-screen"
+      className="flex justify-center relative items-center p-4 bg-amber-200 flex-1"
     >
       <Link to={"/"} className="text-3xl absolute top-4 right-4 text-red-700">
         X
