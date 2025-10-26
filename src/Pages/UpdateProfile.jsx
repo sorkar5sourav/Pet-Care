@@ -37,8 +37,8 @@ const UpdateProfile = () => {
   };
 
   return (
-    <div className="flex-1 flex justify-center items-center bg-linear-to-br from-blue-600 via-indigo-600 to-purple-600 relative overflow-hidden">
-      <div className="card-body max-w-4/5 md:max-w-4/7 lg:max-w-3/7 mx-auto">
+    <div className="flex-1 flex justify-center items-center bg-linear-to-br">
+      <div className="card-body my-25 md:max-w-4/7 lg:max-w-3/7 mx-auto">
         <h2 className="text-3xl font-bold text-center my-8">
           Update Your Name and PhotoURL
         </h2>
@@ -76,7 +76,7 @@ const UpdateProfile = () => {
             </div>
             <button
               type="submit"
-              className="btn btn-primary mt-6 w-full"
+              className="btn btn-soft bg-transparent hover:bg-violet-700 btn-primary mt-6 w-full"
               disabled={loading}
             >
               {loading ? "Updating..." : "Update Profile"}

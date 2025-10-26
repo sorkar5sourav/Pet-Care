@@ -38,27 +38,45 @@ const Details = () => {
     category,
   } = service;
   return (
-    <MyContainer>
-      <div className="p-4 text-center">
-        <h2 className="text-2xl font-bold mb-2">{Name}</h2>
-        <img src={image} alt={Name} className="mb-4 mx-auto" />
-        <p className="mb-2">
-          <strong>Description:</strong> {description}
-        </p>
-        <p className="mb-2">
-          <strong>Provider:</strong> {providerName} ({providerEmail})
-        </p>
-        <p className="mb-2">
-          <strong>Price:</strong> ${price}
-        </p>
-        <p className="mb-2">
-          <strong>Rating:</strong> {rating}★
-        </p>
-        <p className="mb-2">
-          <strong>Slots Available:</strong> {slotsAvailable}
-        </p>
-        <p className="mb-2">
-          <strong>Category:</strong> {category}
+    <MyContainer
+      className={
+        "flex-1 flex-col justify-center items-center flex p-4 md:p-10 "
+      }
+    >
+      <div className="p-6 my-20 bg-[#82b0c4] rounded-4xl text-center">
+        <h2 className="text-4xl  my-4 font-bold text-[#071621]">{Name}</h2>
+        <div className="flex flex-col lg:flex-row justify-between xl:mx-40 items-center">
+          <img
+            src={image}
+            alt={Name}
+            className="rounded-2xl my-10 lg:mx-0 md:h-100 mx-auto"
+          />
+          <div className="flex flex-col gap-10 my-10 mx-6 justify-items-start">
+            <p className="mb-2 text-2xl md:text-3xl text-white">
+              <strong className="text-[#071621]">Provider:</strong>{" "}
+              {providerName} <a href="">({providerEmail})</a>
+            </p>
+            <div className="flex justify-between">
+              <p className="mb-2 md:text-2xl text-green-700">
+                <strong className="text-[#071621]">Price:</strong> ${price}
+              </p>
+              <p className="mb-2 md:text-2xl text-orange-600">
+                <strong className="text-[#071621]">Rating:</strong> {rating}★
+              </p>
+            </div>
+            <div className="md:flex justify-between">
+              <p className="mb-2 md:text-2xl text-red-700">
+                <strong className="text-[#071621]">Slots Available:</strong>{" "}
+                {slotsAvailable}
+              </p>
+              <p className="mb-2 md:text-2xl text-purple-600">
+                <strong className="text-[#071621]">Category:</strong> {category}
+              </p>
+            </div>
+          </div>
+        </div>
+        <p className="my-6 h-80 overflow-y-auto rounded-2xl text-gray-600">
+          <strong className="text-[#071621]">Description:</strong> {description}
         </p>
       </div>
     </MyContainer>

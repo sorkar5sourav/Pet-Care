@@ -40,25 +40,31 @@ const ForgotPassword = () => {
       "_blank"
     );
     return (
-      <div className="flex justify-center items-center p-4 flex-1 relative bg-amber-200">
-        <Link to={"/"} className="text-3xl absolute top-4 right-4 text-red-700">
+      <div className="flex justify-center text-white items-center p-4 flex-1 relative ">
+        <Link
+          to={"/"}
+          className="text-xl md:text-3xl absolute top-4 right-4 text-red-700"
+        >
           X
         </Link>
-        <div className="card text-center bg-base-100 w-full max-w-lg shrink-0 shadow-2xl">
+        <div className="card text-center bg-[#82b0c4] my-25 w-full max-w-lg shrink-0 shadow-2xl">
           <div className="card-body">
             <div className="text-6xl mb-4">📧</div>
-            <h2 className="text-3xl font-bold text-center my-8 text-green-600">
+            <h2 className="text-3xl font-bold text-center my-8 text-green-700">
               Email Sent!
             </h2>
             <p className="text-lg mb-6">
               We've sent a password reset link to <strong>{email}</strong>
             </p>
-            <p className="text-sm text-gray-600 mb-6">
+            <p className="text-sm font-semibold text-gray-600 mb-6">
               Please check your email and follow the instructions to reset your
               password. The link will expire in 1 hour.
             </p>
             <div className="flex flex-col gap-4">
-              <Link to={"/auth/login"} className="btn btn-primary w-full">
+              <Link
+                to={"/auth/login"}
+                className="btn btn-soft btn-primary w-full"
+              >
                 Back to Login
               </Link>
               <button
@@ -75,11 +81,14 @@ const ForgotPassword = () => {
   }
 
   return (
-    <div className="flex justify-center items-center p-4 flex-1 grow relative bg-amber-200">
-      <Link to={"/"} className="text-3xl absolute top-4 right-4 text-red-700">
+    <div className="flex justify-center items-center p-4 flex-1 grow relative text-white">
+      <Link
+        to={"/"}
+        className="text-xl md:text-3xl absolute top-4 right-4 text-red-700"
+      >
         X
       </Link>
-      <div className="card text-center bg-base-100 w-full max-w-lg shrink-0 shadow-2xl">
+      <div className="card text-center bg-[#17435e] my-25 w-full max-w-lg shrink-0 shadow-2xl">
         <h2 className="text-3xl font-bold text-center my-8">
           Can't remember your password?
         </h2>
@@ -97,7 +106,9 @@ const ForgotPassword = () => {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className={`input w-full ${error ? "input-error" : ""}`}
+                className={`input font-semibold text-black w-full ${
+                  error ? "input-error" : ""
+                }`}
                 placeholder="Enter your email address"
                 required
                 disabled={loading}
@@ -105,11 +116,11 @@ const ForgotPassword = () => {
               {error && <div className="text-error text-sm mt-2">{error}</div>}
               <div className="flex justify-between items-center mt-4">
                 <Link to={"/auth/login"} className="text-lg font-bold">
-                  Go Back
+                  ↩️ Go Back
                 </Link>
                 <button
                   type="submit"
-                  className="btn btn-neutral w-3/5 ml-auto"
+                  className="btn btn-outline btn-success w-3/5 ml-auto"
                   disabled={loading || !email}
                 >
                   {loading ? "Sending..." : "Send Reset Link"}

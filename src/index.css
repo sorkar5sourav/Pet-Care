@@ -3,6 +3,26 @@
 .my-btn {
   @apply btn bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white font-semibold border-none hover:scale-105 transition-transform duration-200;
 }
+
+.bg-img {
+  background: url(https://i.ibb.co.com/MyTWWLq2/1761462151512.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.bg-auth-img {
+  background: url(https://i.ibb.co.com/3yN0gKWb/1761462151512-2.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+@media screen and (max-width: 1080px) {
+  .bg-auth-img {
+    background: url(https://i.ibb.co.com/Mx2phTpR/1761462151512-3.jpg);
+  }
+}
 .swiper {
   width: 100%;
   height: 100%;
@@ -27,7 +47,6 @@
   margin-right: auto;
 }
 
-/* Navigation button styles - smaller on mobile */
 .swiper-button-next,
 .swiper-button-prev {
   width: 20px !important;
@@ -41,7 +60,6 @@
   font-size: 10px !important;
 }
 
-/* Medium screens and up */
 @media screen and (min-width: 768px) {
   .swiper-button-next,
   .swiper-button-prev {

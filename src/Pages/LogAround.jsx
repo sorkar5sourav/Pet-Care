@@ -91,14 +91,19 @@ const LogAround = () => {
   return (
     <form
       onSubmit={handleRegister}
-      className="flex justify-center relative items-center p-4 bg-amber-200 flex-1"
+      className="flex justify-center relative items-center p-4 flex-1"
     >
-      <Link to={"/"} className="text-3xl absolute top-4 right-4 text-red-700">
+      <Link
+        to={"/"}
+        className="text-xl md:text-3xl absolute top-4 right-4 text-red-700"
+      >
         X
       </Link>
-      <div className="card bg-base-100 w-full max-w-lg shrink-0 shadow-2xl">
-        <h2 className="text-3xl font-bold text-center my-8">Sign Up Now</h2>
-        <div className="card-body ">
+      <div className="card bg-[#357fa7] w-full my-25 text-white max-w-lg shrink-0 shadow-2xl">
+        <h2 className="text-3xl font-bold text-center my-4 md:my-8">
+          Sign Up Now
+        </h2>
+        <div className="card-body pt-0">
           <div className="border border-gray-200 w-full mb-2"></div>
           <fieldset className="fieldset">
             <div>
@@ -107,7 +112,7 @@ const LogAround = () => {
                 type="text"
                 name="name"
                 placeholder="Enter your full name"
-                className="input input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                className="input font-semibold input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-pink-400"
               />
             </div>
             <div>
@@ -116,7 +121,7 @@ const LogAround = () => {
                 type="text"
                 name="photoURL"
                 placeholder="Your photo URL here"
-                className="input input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                className="input font-semibold input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-pink-400"
               />
             </div>
             <div>
@@ -125,7 +130,7 @@ const LogAround = () => {
                 type="email"
                 name="email"
                 placeholder="example@email.com"
-                className="input input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                className="input font-semibold input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-pink-400"
               />
             </div>
             <div className="relative">
@@ -134,22 +139,27 @@ const LogAround = () => {
                 type={show ? "text" : "password"}
                 name="password"
                 placeholder="••••••••"
-                className="input input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                className="input font-semibold input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-pink-400"
               />
               <span
                 onClick={() => setShow(!show)}
-                className="absolute right-2 top-9 cursor-pointer z-50"
+                className="absolute text-lg right-2 top-9 cursor-pointer z-50"
               >
                 {show ? <FaEye /> : <IoEyeOff />}
               </span>
             </div>
             <div>
-              <a className="link link-hover">Already have an account?</a>
-              <Link to={"/auth/login"} className="link link-hover float-right">
-                Log In
+              <a className="link link-hover text-amber-500">
+                Already have an account?
+              </a>
+              <Link
+                to={"/auth/login"}
+                className="link link-hover text-green-500 float-right"
+              >
+                👉 Log In
               </Link>
             </div>
-            <button type="submit" className="btn btn-neutral mt-4">
+            <button type="submit" className="btn btn-outline btn-accent mt-4">
               Sign Up
             </button>
           </fieldset>

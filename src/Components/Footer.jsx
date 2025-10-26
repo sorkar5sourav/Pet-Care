@@ -4,7 +4,7 @@ import { NavLink } from "react-router";
 
 const Footer = () => {
   return (
-    <div className="bg-neutral text-neutral-content">
+    <div className="bg-[#1c3c5a] text-neutral-content">
       <MyContainer className="footer sm:footer-horizontal p-10 md:px-0 lg:p-10">
         <div className="flex flex-col md:flex-row md:items-center">
           <img

@@ -20,7 +20,7 @@ const Navbar = () => {
       });
   };
   return (
-    <div className="bg-base-100 shadow-sm w-full ">
+    <div className="bg-[#f5f6f8] shadow-sm w-full ">
       <MyContainer className=" navbar p-4">
         <div className="navbar-start">
           <div className="dropdown">

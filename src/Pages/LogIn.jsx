@@ -72,16 +72,19 @@ const LogIn = () => {
   };
 
   return (
-    <div className="flex flex-1 justify-center items-center p-4 relative bg-amber-200">
-      <Link to={"/"} className="text-3xl absolute top-4 right-4 text-red-700">
+    <div className="flex flex-1 justify-center items-center px-10 relative">
+      <Link
+        to={"/"}
+        className="text-xl md:text-3xl absolute top-4 right-4 text-red-700"
+      >
         X
       </Link>
-      <div className="card bg-base-100 w-full max-w-lg shrink-0 shadow-2xl">
-        <h2 className="text-3xl font-bold text-center my-8">
+      <div className="card bg-[#357fa7] my-25 text-white w-full max-w-lg shrink-0 shadow-2xl">
+        <h2 className="text-3xl font-bold text-center my-4 md:my-8">
           LogIn Your Account
         </h2>
 
-        <div className="card-body">
+        <div className="card-body pt-0">
           <div className="border border-gray-200 w-full mb-5"></div>
           <form onSubmit={handleSignin}>
             <fieldset className="fieldset">
@@ -94,7 +97,7 @@ const LogIn = () => {
                   value={email || ""}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="example@email.com"
-                  className="input input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                  className="input font-semibold input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-blue-400"
                 />
               </div>
 
@@ -104,32 +107,35 @@ const LogIn = () => {
                   type={show ? "text" : "password"}
                   name="password"
                   placeholder="••••••••"
-                  className="input input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                  className="input font-semibold input-bordered w-full bg-white/20 placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-blue-400"
                 />
                 <span
                   onClick={() => setShow(!show)}
-                  className="absolute right-2 top-9 cursor-pointer z-50"
+                  className="absolute right-2 top-9 text-lg cursor-pointer z-50"
                 >
                   {show ? <IoEyeOff /> : <FaEye />}
                 </span>
               </div>
 
-              <div>
+              <div className="mt-3">
                 <Link
                   state={{ email: email }}
                   to={"/auth/forgot-password"}
-                  className="link link-hover"
+                  className="link  link-hover text-amber-500"
                 >
                   Forgot Password?
                 </Link>
                 <Link
                   to={"/auth/signup"}
-                  className="link link-hover float-right"
+                  className="link link-hover text-green-500 float-right"
                 >
-                  New? Sign Up
+                  New? 👉Sign Up
                 </Link>
               </div>
-              <button type="submit" className="btn btn-neutral mt-4">
+              <button
+                type="submit"
+                className="btn btn-outline btn-success mt-4"
+              >
                 Login
               </button>
               <button
