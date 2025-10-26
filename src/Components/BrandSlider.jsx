@@ -44,7 +44,7 @@ export default function BrandSlider() {
         loop={true}
         autoplay={{ delay: 3000, disableOnInteraction: false }}
         modules={[Autoplay]}
-        className="mySwiper bg-white rounded-xl border-gray-400 flex justify-between items-center my-10 border"
+        className="mySwiper bg-white rounded-xl border-gray-400 flex justify-between items-center mb-10 border"
       >
         {images.map((image, i) => (
           <SwiperSlide key={i}>

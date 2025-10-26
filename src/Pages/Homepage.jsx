@@ -37,6 +37,7 @@ const Homepage = () => {
       <HeroSlider />
       <LoadTab activeTab={activeTab} setActiveTab={setActiveTab} />
       {renderContent()}
+      <h3 className="text-xl mt-10 font-bold">Brands</h3>
       <BrandSlider />
     </MyContainer>
   );

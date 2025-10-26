@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import useServices from "../Components/UseService";
 import MyContainer from "../Components/MyContainer";
 import toast from "react-hot-toast";
@@ -14,7 +14,7 @@ const Details = () => {
   // console.log(user);
   if (loading) {
     return (
-      <div className="p-4">
+      <div className="flex-1 flex-col justify-center items-center flex p-4 md:p-10">
         <div className="flex justify-center items-center h-64">
           <span className="loading loading-spinner loading-lg"></span>
         </div>
@@ -24,9 +24,15 @@ const Details = () => {
 
   if (!service) {
     return (
-      <div className="p-4">
+      <div className="flex-1 flex-col justify-center items-center flex p-4 md:p-10">
         <div className="alert alert-error">
           <span>Service not found!</span>
+          <Link
+            to="/"
+            className="btn btn-outline btn-error text-white py-3 px-8 hover:scale-105 transition ease-in-out rounded-lg"
+          >
+            Go Back!
+          </Link>
         </div>
       </div>
     );

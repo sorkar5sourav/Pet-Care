@@ -9,6 +9,7 @@ import ForgotPassword from "../Pages/ForgotPassword";
 import PrivateRoute from "./PrivateRoute";
 import Profile from "../Pages/Profile";
 import UpdateProfile from "../Pages/UpdateProfile";
+import ErrorPage from "../Pages/ErorPage";
 const router = createBrowserRouter([
   {
     path: "/",
@@ -65,7 +66,7 @@ const router = createBrowserRouter([
 
   {
     path: "/*",
-    element: <h2>404 NOT FOUND</h2>,
+    element: <ErrorPage />,
   },
   //   {
   //     path: "/",
