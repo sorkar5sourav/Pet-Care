@@ -49,9 +49,6 @@ const Navbar = () => {
                 <MyLink to={"/"}>Home</MyLink>
               </li>
               <li>
-                <MyLink to={"/service"}>Services</MyLink>
-              </li>
-              <li>
                 <MyLink to={"/profile"}>Profile</MyLink>
               </li>
             </ul>
@@ -68,8 +65,6 @@ const Navbar = () => {
         </div>
         <div className="navbar-center menu menu-horizontal gap-10 hidden lg:flex">
           <MyLink to={"/"}>Home</MyLink>
-
-          <MyLink to={"/service"}>Services</MyLink>
 
           <MyLink to={"/profile"}>Profile</MyLink>
         </div>

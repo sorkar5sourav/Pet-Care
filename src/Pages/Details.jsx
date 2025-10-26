@@ -1,10 +1,17 @@
 import { useParams } from "react-router-dom";
 import useServices from "../Components/UseService";
 import MyContainer from "../Components/MyContainer";
+import toast from "react-hot-toast";
+import { useContext, useState } from "react";
+import { AuthContext } from "../context/AuthContext";
 const Details = () => {
   const { services, loading } = useServices();
   const { id } = useParams();
   const service = services.find((p) => p.serviceId === Number(id));
+  const { user } = useContext(AuthContext);
+  const [emailValue, setEmailValue] = useState(user.email);
+  const [nameValue, setNameValue] = useState(user.displayName);
+  // console.log(user);
   if (loading) {
     return (
       <div className="p-4">
@@ -36,6 +43,18 @@ const Details = () => {
     slotsAvailable,
     category,
   } = service;
+  const handleEmailChange = (event) => {
+    setEmailValue(event.target.value);
+  };
+  const handleNameChange = (event) => {
+    setNameValue(event.target.value);
+  };
+  const handleBooking = (e) => {
+    e.preventDefault();
+    toast.success("Service Booked");
+    setEmailValue("");
+    setNameValue("");
+  };
   return (
     <MyContainer
       className={
@@ -43,15 +62,17 @@ const Details = () => {
       }
     >
       <div className="p-6 my-20 bg-[#82b0c4] rounded-4xl text-center">
-        <h2 className="text-4xl  my-4 font-bold text-[#071621]">{Name}</h2>
-        <div className="flex flex-col lg:flex-row justify-between xl:mx-40 items-center">
+        <h2 className="text-4xl  mt-4 mb-10 font-bold text-[#071621]">
+          {Name}
+        </h2>
+        <div className="flex flex-col bg-white rounded-2xl lg:flex-row justify-between xl:mx-40 items-center">
           <img
             src={image}
             alt={Name}
-            className="rounded-2xl my-10 lg:mx-0 md:h-100 mx-auto"
+            className="rounded-2xl md:mt-10 lg:mt-0 md:h-100"
           />
           <div className="flex flex-col gap-10 my-10 mx-6 justify-items-start">
-            <p className="mb-2 text-2xl md:text-3xl text-white">
+            <p className="mb-2 text-2xl md:text-3xl text-blue-600 font-bold">
               <strong className="text-[#071621]">Provider:</strong>{" "}
               {providerName} <a href="">({providerEmail})</a>
             </p>
@@ -78,20 +99,38 @@ const Details = () => {
           <strong className="text-[#071621]">Description:</strong> {description}
         </p>
       </div>
+      <div className="">
+        <div className=""></div>
+        <form onSubmit={handleBooking}>
+          <fieldset className="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
+            <label className="label">Email</label>
+            <input
+              onChange={handleEmailChange}
+              value={emailValue}
+              name="email"
+              type="email"
+              className="input"
+              placeholder="Email"
+            />
+
+            <label className="label">Name</label>
+            <input
+              onChange={handleNameChange}
+              value={nameValue}
+              type="Name"
+              name="name"
+              className="input"
+              placeholder="Your Name"
+            />
+
+            <button type="submit" className="btn btn-neutral mt-4">
+              Book Now
+            </button>
+          </fieldset>
+        </form>
+      </div>
     </MyContainer>
   );
 };
 
 export default Details;
-
-//  "serviceId": 102,
-//     "serviceName": "Anti-Freeze Safety & Toxicity Check-up",
-//     "providerName": "PetGuard Vets",
-//     "providerEmail": "vets@petguard.com",
-//     "price": 65,
-//     "rating": 4.9,
-//     "slotsAvailable": 2,
-//     "description": "A focused veterinary check-up and consultation on winter hazards like antifreeze, road salt, and proper pet hydration.",
-//     "image": "https://i.ibb.co.com/QjXRtw0q/Safety-check-up.png",
-//     "category": "Veterinary & Safety"
-//   },

@@ -109,5 +109,14 @@
     "description": "If your pet spends time outdoors, their water bowl can freeze quickly. Check and replenish it frequently throughout the day. Consider purchasing a pet-safe heated water bowl to ensure continuous access to liquid water, which is vital for preventing dehydration and related illnesses.",
     "icon": "sun",
     "keywords": ["Freezing", "Dehydration", "Heated Bowl", "Water Access"]
+  },
+  {
+    "tipId": 212,
+    "title": "Paw Protection Protocol",
+    "category": "Outdoor Safety",
+    "importanceLevel": "Critical",
+    "description": "Road salt, de-icers, and antifreeze are toxic and can cause chemical burns on paw pads. Apply a pet-safe balm or wax (like Musher’s Secret) before walks. After every walk, thoroughly wipe and wash your pet's paws, removing any chemical residue or ice balls that form between the toes.",
+    "icon": "shield",
+    "keywords": ["Road Salt", "De-Icers", "Paw Balm", "Cracked Pads"]
   }
 ]

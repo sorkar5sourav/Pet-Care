@@ -1,14 +1,9 @@
 import React from "react";
-import axios from "axios";
-import { useEffect, useState } from "react";
-const CareTips = () => {
-  const [CareTips, setCareTips] = useState([]);
-  useEffect(() => {
-    axios("../care-tips.json").then((data) => setCareTips(data.data));
-  }, []);
+
+const CareTips = ({ careTips = [] }) => {
   return (
     <div className="grid animate__animated animate__slideInLeft animate__delay-0.5s flex-1 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 p-6 lg:p-10 gap-6">
-      {CareTips.map((care) => (
+      {careTips.map((care) => (
         <div key={care.tipId} className="card bg-base-100 shadow-sm">
           <div className="card-body">
             <div className="flex justify-between items-center">

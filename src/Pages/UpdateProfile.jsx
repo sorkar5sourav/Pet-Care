@@ -7,8 +7,8 @@ const UpdateProfile = () => {
   const navigate = useNavigate();
 
   const [formData, setFormData] = useState({
-    name: user?.displayName || "",
-    photoURL: user?.photoURL || "",
+    name: user?.displayName,
+    photoURL: user?.photoURL,
   });
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");

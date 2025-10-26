@@ -8,9 +8,10 @@ import Vets from "../Components/Vets";
 import CareTips from "../Components/CareTips";
 import LoadTab from "../Components/LoadTab";
 import { useState } from "react";
+import BrandSlider from "../Components/BrandSlider";
 
 const Homepage = () => {
-  const { services, loading } = useServices();
+  const { services, careTips, vets, loading } = useServices();
   const [activeTab, setActiveTab] = useState("services");
   const renderContent = () => {
     switch (activeTab) {
@@ -25,9 +26,9 @@ const Homepage = () => {
           </div>
         );
       case "vets":
-        return <Vets />;
+        return <Vets vets={vets} />;
       case "tips":
-        return <CareTips />;
+        return <CareTips careTips={careTips} />;
     }
   };
 
@@ -36,6 +37,7 @@ const Homepage = () => {
       <HeroSlider />
       <LoadTab activeTab={activeTab} setActiveTab={setActiveTab} />
       {renderContent()}
+      <BrandSlider />
     </MyContainer>
   );
 };
