@@ -1,0 +1,113 @@
+[
+  {
+    "tipId": 201,
+    "title": "Monitor Indoor Temperatures",
+    "category": "Shelter & Comfort",
+    "importanceLevel": "High",
+    "description": "Ensure indoor heating is adequate, especially for senior, sick, or very young pets. While pets are resilient, they are susceptible to cold. Keep beds off cold floors (use insulated beds or blankets) and ensure outdoor access points (like pet doors) are not letting in cold drafts. Never leave pets unattended in cold cars, as vehicles can act like refrigerators.",
+    "icon": "home",
+    "keywords": ["Drafts", "Heating", "Senior Pets", "Insulation"]
+  },
+  {
+    "tipId": 202,
+    "title": "Paw Protection Protocol",
+    "category": "Outdoor Safety",
+    "importanceLevel": "Critical",
+    "description": "Road salt, de-icers, and antifreeze are toxic and can cause chemical burns on paw pads. Apply a pet-safe balm or wax (like Musher’s Secret) before walks. After every walk, thoroughly wipe and wash your pet's paws, removing any chemical residue or ice balls that form between the toes.",
+    "icon": "shield",
+    "keywords": ["Road Salt", "De-Icers", "Paw Balm", "Cracked Pads"]
+  },
+  {
+    "tipId": 203,
+    "title": "Watch for Antifreeze Toxicity",
+    "category": "Toxin Awareness",
+    "importanceLevel": "Critical",
+    "description": "Antifreeze is highly toxic but has a deceptively sweet taste that attracts pets. Even small amounts can be fatal. If you use it, ensure containers are tightly sealed and clean up any spills immediately. Look for pet-safe alternatives that use propylene glycol instead of ethylene glycol.",
+    "icon": "alert-triangle",
+    "keywords": ["Toxin", "Ethylene Glycol", "Spills", "Symptoms"]
+  },
+  {
+    "tipId": 204,
+    "title": "Maintain Hydration and Diet",
+    "category": "Nutrition & Wellness",
+    "importanceLevel": "High",
+    "description": "Pets need access to fresh, unfrozen water, especially if they spend time outdoors. Dry indoor air can increase dehydration risk. Consult your vet or nutritionist about slightly adjusting calorie intake. Some very active outdoor pets may need more food to maintain body heat, while less active indoor pets may need slightly less to prevent winter weight gain.",
+    "icon": "droplet",
+    "keywords": ["Water", "Dehydration", "Calorie Adjustment", "Metabolism"]
+  },
+  {
+    "tipId": 205,
+    "title": "Indoor Exercise & Enrichment",
+    "category": "Behavior & Exercise",
+    "importanceLevel": "Medium",
+    "description": "Reduced time outdoors can lead to boredom and destructive behavior. Engage your pet with indoor activities like puzzle toys, scent games, and short training sessions. This mental stimulation is often more tiring than a short walk and helps maintain a balanced temperament.",
+    "icon": "zap",
+    "keywords": ["Boredom", "Mental Stimulation", "Puzzle Toys", "Training"]
+  },
+  {
+    "tipId": 206,
+    "title": "Grooming and Coat Care",
+    "category": "Grooming",
+    "importanceLevel": "Medium",
+    "description": "Avoid clipping your pet’s coat too short, as their natural fur provides vital insulation against the cold. Frequent brushing is important for preventing mats, which can trap moisture and irritate the skin. If bathing, ensure your pet is completely dry before they go outside.",
+    "icon": "scissors",
+    "keywords": ["Insulation", "Clipping", "Brushing", "Mats"]
+  },
+  {
+    "tipId": 207,
+    "title": "Check Warm Engine Areas",
+    "category": "Outdoor Safety",
+    "importanceLevel": "Critical",
+    "description": "Stray or outdoor cats often seek warmth near car engines. Before starting your vehicle, particularly after it's been parked for a while, tap loudly on the hood or honk the horn. This noise will startle and encourage any sleeping animal to leave the engine compartment, preventing severe injury or death.",
+    "icon": "car",
+    "keywords": ["Cats", "Vehicles", "Engine", "Honk", "Stray Animals"]
+  },
+  {
+    "tipId": 208,
+    "title": "Avoid Hypothermia Symptoms",
+    "category": "Emergency Health",
+    "importanceLevel": "High",
+    "description": "Never leave a pet outside for extended periods. Watch for signs of hypothermia, which include shivering, weakness, slow breathing, and lethargy. If you suspect hypothermia, wrap the pet in warm blankets and contact your vet immediately. Use a heating pad, but ensure a towel is placed between the pad and the pet's skin to prevent burns.",
+    "icon": "thermometer",
+    "keywords": [
+      "Shivering",
+      "Weakness",
+      "Lethargy",
+      "Vet Contact",
+      "Heating Pad"
+    ]
+  },
+  {
+    "tipId": 209,
+    "title": "Maintain Consistent Grooming",
+    "category": "Grooming & Coat",
+    "importanceLevel": "Medium",
+    "description": "While you shouldn't shave your pet, consistent daily brushing is crucial in winter. It stimulates oil production for a healthier, insulating coat and prevents matting. Mats hold moisture against the skin, which can lead to chafing and increased cold exposure. Pay special attention to long-haired breeds.",
+    "icon": "brush",
+    "keywords": ["Brushing", "Mats", "Insulation", "Oils", "Coat Health"]
+  },
+  {
+    "tipId": 210,
+    "title": "Beware of Toxic Holiday Plants",
+    "category": "Toxin Awareness",
+    "importanceLevel": "Medium",
+    "description": "Certain decorative plants commonly brought into the home during winter holidays, like mistletoe, holly, and some lilies, are toxic to pets. Keep them well out of reach or opt for pet-safe artificial decorations. Know the symptoms of plant poisoning (vomiting, diarrhea) and have your vet's number handy.",
+    "icon": "gift",
+    "keywords": [
+      "Mistletoe",
+      "Holly",
+      "Poinsettia",
+      "Vomiting",
+      "Holiday Safety"
+    ]
+  },
+  {
+    "tipId": 211,
+    "title": "Monitor Outdoor Water Bowls",
+    "category": "Outdoor Safety",
+    "importanceLevel": "High",
+    "description": "If your pet spends time outdoors, their water bowl can freeze quickly. Check and replenish it frequently throughout the day. Consider purchasing a pet-safe heated water bowl to ensure continuous access to liquid water, which is vital for preventing dehydration and related illnesses.",
+    "icon": "sun",
+    "keywords": ["Freezing", "Dehydration", "Heated Bowl", "Water Access"]
+  }
+]

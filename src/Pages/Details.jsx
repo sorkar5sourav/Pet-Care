@@ -1,6 +1,5 @@
 import { useParams } from "react-router-dom";
 import useServices from "../Components/UseService";
-import { AuthContext } from "../context/AuthContext";
 import MyContainer from "../Components/MyContainer";
 const Details = () => {
   const { services, loading } = useServices();

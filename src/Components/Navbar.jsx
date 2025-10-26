@@ -104,7 +104,7 @@ const Navbar = () => {
           ) : (
             <button className="my-btn">
               <Link className="hover:underline" to={"/auth/signup"}>
-                Sign Up
+                Register
               </Link>
               /
               <Link className="hover:underline" to={"/auth/login"}>

@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 
 const useServices = () => {
   const [services, setServices] = useState([]);
+
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 

@@ -1,0 +1,42 @@
+[
+  {
+    "expertId": 301,
+    "name": "Dr. Clara Henson, DVM",
+    "title": "Lead Geriatric & Thermal Specialist",
+    "provider": "Gentle Paws Rehab",
+    "image": "https://i.ibb.co.com/JTXZC1p/vet-3.png",
+    "specialty": "Senior Care, Joint Health, and Cold-Weather Mobility",
+    "bio": "Dr. Henson has over 20 years of experience focusing on the welfare of aging pets. Her passion lies in non-invasive therapies, pain management, and optimizing home environments for pets with arthritis. She leads the development of our Senior Pet Joint Warmth Therapy program and is certified in veterinary acupuncture and rehabilitation.",
+    "contact": "clara.henson@gentlepaws.com"
+  },
+  {
+    "expertId": 302,
+    "name": "Dr. Samuel 'Sam' Lee, BVSc",
+    "title": "Toxin & Emergency Wellness Advisor",
+    "provider": "PetGuard Vets",
+    "image": "https://i.ibb.co.com/5XZdymy0/vet-2.png",
+    "specialty": "Preventative Medicine, Emergency Toxicology, and Small Animal Internal Medicine",
+    "bio": "A graduate of the Royal Veterinary College, Dr. Lee is dedicated to preventative care. He heads the PetGuard winter safety initiatives, focusing heavily on educating owners about household and environmental toxins like antifreeze and de-icing salts. His expertise is crucial in the Anti-Freeze Safety & Toxicity Check service.",
+    "contact": "sam.lee@petguard.com"
+  },
+  {
+    "expertId": 303,
+    "name": "Dr. Elena Vargas, CVT, VTS (Nutrition)",
+    "title": "Certified Veterinary Nutritionist",
+    "provider": "NutriPet Advisors",
+    "image": "https://i.ibb.co.com/d4S13Xwc/Vet-1.png",
+    "specialty": "Dietary Planning, Calorie Management, and Essential Fatty Acids",
+    "bio": "Dr. Vargas specializes in creating personalized nutritional plans that adapt to a pet's life stage and seasonal needs. She holds a Veterinary Technician Specialist certification in Nutrition. In winter, she focuses on optimizing caloric intake and balancing EFAs to support coat insulation and joint health, the foundation of the Custom Calorie & Winter Diet Plan.",
+    "contact": "elena.vargas@nutripet.com"
+  },
+  {
+    "expertId": 304,
+    "name": "Dr. Alex Chen, DVM, DACVB",
+    "title": "Veterinary Behavior Consultant",
+    "provider": "Furry Fun Trainers",
+    "image": "https://i.ibb.co.com/35W8gY59/vet-4.png",
+    "specialty": "Applied Animal Behavior and Indoor Enrichment",
+    "bio": "Dr. Chen is passionate about mental wellness. As a board-certified veterinary behaviorist, he provides strategies to prevent winter-related anxiety and destructive behavior caused by reduced outdoor activity. His expertise guides our Indoor Pet Enrichment Session, ensuring pets stay mentally stimulated and happy indoors.",
+    "contact": "alex.chen@furryfun.com"
+  }
+]
