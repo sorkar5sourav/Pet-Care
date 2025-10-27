@@ -81,3 +81,132 @@ Pet Care Service is a comprehensive web application designed to help pet owners 
 
 - **ESLint** - Code linting
 - **PostCSS** - CSS processing
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn package manager
+- Firebase account for authentication
+
+### Installation
+
+1. **Clone the repository**
+
+   ```bash
+   git clone <repository-url>
+   cd Pet-care-Shop
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **Configure Firebase**
+
+   - Create a new Firebase project at [Firebase Console](https://console.firebase.google.com)
+   - Enable Email/Password and Google authentication
+   - Copy your Firebase configuration
+   - Update `src/firebase.config.js` with your credentials
+
+4. **Start the development server**
+
+   ```bash
+   npm run dev
+   ```
+
+5. **Build for production**
+
+   ```bash
+   npm run build
+   ```
+
+6. **Preview production build**
+   ```bash
+   npm run preview
+   ```
+
+## 📁 Project Structure
+
+```
+Pet-care-Shop/
+├── public/                 # Static assets
+│   ├── care-tips.json     # Care tips data
+│   ├── service.json       # Services data
+│   └── vets.json          # Veterinarian data
+├── src/
+│   ├── Components/        # Reusable components
+│   │   ├── BrandSlider.jsx
+│   │   ├── CareTips.jsx
+│   │   ├── Footer.jsx
+│   │   ├── HeroSlider.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── ServiceCard.jsx
+│   │   ├── Vets.jsx
+│   │   └── ...
+│   ├── context/           # React context providers
+│   │   ├── AuthContext.jsx
+│   │   └── AuthProvider.jsx
+│   ├── firebase.config.js # Firebase configuration
+│   ├── Layouts/           # Layout components
+│   │   ├── AuthLayout.jsx
+│   │   └── HomeLayout.jsx
+│   ├── Pages/             # Page components
+│   │   ├── Details.jsx
+│   │   ├── Homepage.jsx
+│   │   ├── LogIn.jsx
+│   │   ├── LogAround.jsx  # Signup page
+│   │   ├── Profile.jsx
+│   │   └── ...
+│   ├── routs/             # Routing configuration
+│   │   ├── PrivateRoute.jsx
+│   │   └── router.jsx
+│   └── main.jsx           # Application entry point
+└── package.json           # Project dependencies
+```
+
+## 🔑 Key Features Implementation
+
+### Smart Route Protection
+
+- Private routes automatically redirect unauthenticated users to login
+- Preserves intended destination for post-authentication redirect
+- Supports both login and signup flows with state preservation
+
+### Authentication Flow
+
+1. User attempts to access protected page (e.g., `/profile` or `/details/:id`)
+2. `PrivateRoute` checks authentication status
+3. If not logged in, redirects to `/auth/login` with `from` state
+4. After successful login/signup, user is redirected to original destination
+5. Supports switching between login and signup while preserving destination
+
+## 🌐 Live Demo
+
+Visit the live application at [your-deployed-url]
+
+## 📝 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+## 👨‍💻 Development
+
+Built with ❤️ using React and modern web technologies.
+
+---
+
+**Note**: Make sure to configure your Firebase credentials before running the application in development or production mode.
