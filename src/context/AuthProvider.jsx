@@ -10,7 +10,7 @@ import {
   signOut,
   updateProfile,
 } from "firebase/auth";
-import { auth } from "../Components/firebase.config";
+import { auth } from "../firebase.config";
 
 const googleProvider = new GoogleAuthProvider();
 

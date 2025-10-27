@@ -1,8 +1,10 @@
-import React from "react";
+import React, { useContext } from "react";
 import MyContainer from "./MyContainer";
 import { NavLink } from "react-router";
+import { AuthContext } from "../context/AuthContext";
 
 const Footer = () => {
+  const { user } = useContext(AuthContext);
   return (
     <div className="bg-[#1c3c5a] text-neutral-content">
       <MyContainer className="footer sm:footer-horizontal p-10 md:px-0 lg:p-10">
@@ -73,7 +75,7 @@ const Footer = () => {
           <h6 className="footer-title">My Account</h6>
           <a className="link link-hover">Privacy & Policy</a>
           <NavLink to={"/auth/login"} className="link link-hover">
-            Log In
+            {user ? "Switch Account" : "Log In"}
           </NavLink>
         </nav>
         <nav>

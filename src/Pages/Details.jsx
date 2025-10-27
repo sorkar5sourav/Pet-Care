@@ -67,7 +67,7 @@ const Details = () => {
         "flex-1 flex-col justify-center items-center flex p-4 md:p-10 "
       }
     >
-      <div className="p-6 my-20 bg-[#82b0c4] rounded-4xl text-center">
+      <div className="p-6 my-20 bg-linear-to-br from-[#00729b] via-[#00a2dc] to-[#1fc4ff] rounded-4xl text-center">
         <h2 className="text-4xl  mt-4 mb-10 font-bold text-[#071621]">
           {Name}
         </h2>
@@ -105,8 +105,15 @@ const Details = () => {
           <strong className="text-[#071621]">Description:</strong> {description}
         </p>
       </div>
-      <div className="">
-        <div className=""></div>
+      <div className="flex flex-col w-full justify-between items-center md:flex-row bg-[#4b9041] my-6 p-6 rounded-2xl">
+        <div className="text-center mb-8">
+          <h1 className="text-3xl text-white font-bold">
+            Book Your Service Now!
+          </h1>
+          <p className="text-gray-300 my-4">
+            Send Your Name and Contacts to Get a Schedule
+          </p>
+        </div>
         <form onSubmit={handleBooking}>
           <fieldset className="fieldset bg-base-200 border-base-300 rounded-box w-xs border p-4">
             <label className="label">Email</label>

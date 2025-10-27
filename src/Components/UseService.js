@@ -14,9 +14,9 @@ const useServices = () => {
 
     // Load all three JSON files in parallel
     Promise.all([
-      axios("../service.json"),
-      axios("../care-tips.json"),
-      axios("../vets.json"),
+      axios("/service.json"),
+      axios("/care-tips.json"),
+      axios("/vets.json"),
     ])
       .then(([servicesData, careTipsData, vetsData]) => {
         setServices(servicesData.data);

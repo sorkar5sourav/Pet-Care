@@ -17,16 +17,11 @@ const LogIn = () => {
     signInWithEmailFunc,
     setLoading,
     setUser,
-    user,
   } = useContext(AuthContext);
 
   const location = useLocation();
-  const from = location.state || "/";
+  const from = location.state?.from || "/";
   const navigate = useNavigate();
-
-  if (user) {
-    return <Navigate to="/"></Navigate>;
-  }
 
   // console.log(location);
 
@@ -56,7 +51,7 @@ const LogIn = () => {
   };
 
   const handleGoogleSignin = () => {
-    console.log("google signin");
+    // console.log("google signin");
     signInWithEmailFunc()
       .then((res) => {
         // console.log(res);

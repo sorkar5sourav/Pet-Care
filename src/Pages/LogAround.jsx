@@ -1,5 +1,5 @@
 import React, { useContext, useState } from "react";
-import { Link, Navigate, useNavigate } from "react-router";
+import { Link, Navigate, useNavigate, useLocation } from "react-router";
 import { AuthContext } from "../context/AuthContext";
 import { toast } from "react-hot-toast";
 import { FaEye } from "react-icons/fa";
@@ -14,9 +14,10 @@ const LogAround = () => {
     updateProfileFunc,
     setLoading,
     setUser,
-    user,
   } = useContext(AuthContext);
   const navigate = useNavigate();
+  const location = useLocation();
+  const from = location.state?.from || "/";
   const handleRegister = (e) => {
     e.preventDefault();
     const displayName = e.target.name?.value;
@@ -30,9 +31,7 @@ const LogAround = () => {
       photoURL,
       password,
     });
-    if (user) {
-      return <Navigate to="/"></Navigate>;
-    }
+
     const regExp =
       /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&#^()\-_=+])[A-Za-z\d@$!%*?&#^()\-_=+]{8,}$/;
 
@@ -53,7 +52,7 @@ const LogAround = () => {
             setLoading(false);
             setUser(res.user);
             toast.success("Signup successful");
-            navigate("/");
+            navigate(from);
           })
           .catch((e) => {
             console.log(e);
@@ -154,6 +153,7 @@ const LogAround = () => {
               </a>
               <Link
                 to={"/auth/login"}
+                state={{ from: from }}
                 className="link link-hover text-green-500 float-right"
               >
                 👉 Log In
